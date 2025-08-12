@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    background-color: grey;
+}
+
+.card {
+
+    background-color: azure;
+    width: 200px;
+    padding: 20px;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 30px rgb(41, 40, 40);
+}
+.im_pr {
+    width: 100%;
+}
+.color {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.blue, .black, .green, .yellow {
+    width: 15px;
+    height: 15px;
+    /* background-color: aqua; */
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 2px double grey;
+}
+.blue {
+    background-color: blue;
+}
+.black {
+    background-color: black;
+}
+.green {
+    background-color: rgb(127, 238, 201);
+}
+.yellow {
+    background-color: yellow;
+}
+.prod_title {
+    margin-top: 10px;
+    font-size: 14px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+}
+.card_sab {
+    max-height: 0;
+    overflow: hidden; /*скрываем содержимое когда
+    max-height=0 */
+    opacity: 0;
+    transition: max-height 0.5s ease,
+    opacity 0.5s ease;
+    margin-top: 10px;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+}
+.price {
+    margin-top: 20px;
+  line-height: 0.5;
+}
+s {
+    font-weight: 500;
+    color: gray;
+}
+p {
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: red
+}
+.buy {
+    margin-top: 10px;
+    text-align: center;
+}
+.btn {
+background-color: rgb(176, 70, 70);
+padding: 7px 12px;
+text-decoration: none;
+color: aliceblue;
+border-radius: 6px;
+transition: background-color 0.4s linear; 
+}
+.btn:hover {
+    background-color: red;
+}
+.card:hover .card_sab {
+    max-height: 100%;
+    opacity: 1;
+}
